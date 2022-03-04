@@ -80,9 +80,9 @@
 ### Table Name: Schools
 | School_ID | School_Name | City | State | Address |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-1	Cascadia	Bothell	WA	134 AVE NE
-2	UW	Seattle	WA	14 ST South
-3	WSU	Pullman	WA	197 CT W
+| 1 | Cascadia | Bothell | WA | 134 AVE NE |
+| 2 | UW | Seattle | WA | 14 ST South |
+| 3 | WSU | Pullman | WA | 197 CT W |
 
 ### Table Name: Messages		
 | Message_ID | Message_Text | Recipient	| Sender |
