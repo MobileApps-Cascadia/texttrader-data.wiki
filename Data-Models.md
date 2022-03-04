@@ -1,5 +1,6 @@
 ###Characteristics: 
 ### Table Name: Users
+| Column name | Value | Purpose |
 | ------------- | ------------- | ------------- |
 | User_ID | INT | Primary Key |
 | Username | VARCHAR | User chosen name |
@@ -8,14 +9,16 @@
 | School_ID | INT | Foreign key of where the user goes to school |
 
 ### Table Name: Profile_History
-| User_ID | INT | Foreign Key | 
+| Column name | Value | Purpose |
 | ------------- | ------------- | ------------- |
+| User_ID | INT | Foreign Key | 
 | Listing_History(Listing_ID) | INT | Foreign Key |
 | Message_History(Message_ID) |	INT | Foreign key |
 
 ### Table Name: Books
-| Book_ID | INT | Primary Key |
+| Column name | Value | Purpose |
 | ------------- | ------------- | ------------- |
+| Book_ID | INT | Primary Key |
 | ISBN | VARCHAR | Book identifier |
 | Book_Title | VARCHAR | Book title |
 | Author_First_Name | VARCHAR |	Books authors first name |
@@ -23,21 +26,24 @@
 | Location | VARCHAR | Which school the book belongs to |
 
 ### Table Name: User_Books
-| Listing_ID | INT | Primary Key |
+| Column name | Value | Purpose |
 | ------------- | ------------- | ------------- |
+| Listing_ID | INT | Primary Key |
 | User_ID | INT | Foreign Key |
 | Book_ID | INT | Foreign Key |
 
 ### Table Name: Schools
-| School_ID | INT | Primary Key |
+| Column name | Value | Purpose |
 | ------------- | ------------- | ------------- |
+| School_ID | INT | Primary Key |
 | School_Name | VARCHAR | Name of the school |
 | City | VARCHAR | City of the school |
 | State | VARCHAR | State of the school |
 
 ### Table Name: Messages
-| Message_ID | INT | Primary Key |
+| Column name | Value | Purpose |
 | ------------- | ------------- | ------------- |
+| Message_ID | INT | Primary Key |
 | Sender_ID(User_ID) | INT | Foreign key |
 | Recipient_ID(User_ID) | INT | Foreign key |
 | Message_Text | VARCHAR | The message text |
