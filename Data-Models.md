@@ -1,4 +1,4 @@
-###Characteristics: 
+#Characteristics: 
 ### Table Name: Users
 | Column name | Value Type| Purpose |
 | ------------- | ------------- | ------------- |
@@ -48,7 +48,7 @@
 | Recipient_ID(User_ID) | INT | Foreign key |
 | Message_Text | VARCHAR | The message text |
 
-### Sample Values: 
+# Sample Values: 
 ### Table Name: Users
 | User_ID | Username | Password| Email| School_ID |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
