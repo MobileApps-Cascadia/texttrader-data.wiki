@@ -1,7 +1,6 @@
 ###Characteristics: 
 ### Table Name: Users
 | User_ID | INT | Primary Key |
-| ------------- | ------------- | ------------- |
 | Username | VARCHAR | User chosen name |
 | Password | VARCHAR | User chosen password to login |
 | Email | VARCHAR | Users chosen email for account recovery |
