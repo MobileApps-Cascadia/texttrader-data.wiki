@@ -1,4 +1,4 @@
-#Characteristics: 
+# Characteristics: 
 ### Table Name: Users
 | Column name | Value Type| Purpose |
 | ------------- | ------------- | ------------- |
