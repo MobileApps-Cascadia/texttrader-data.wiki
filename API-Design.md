@@ -10,15 +10,15 @@ none
 texttrader.com/api/register 
 
 **Request body:**
-{"username": “Juice”,
+`{"username": “Juice”,
 "password":"178HiHouman!!!",
-"email":"justin.example@email.com"}
+"email":"justin.example@email.com"}`
 
 **API respond:**
-{
+`{
 “success”:true
 “msg”: “account created”
-}
+}`
 
 ## LOGIN (POST)
 
@@ -33,17 +33,17 @@ password – user’s password
 texttrader.com/api/login 
 
 **Request body:**
-{"username": “Juice”,
-"password":"Password11!!”}
+`{"username": “Juice”,
+"password":"Password11!!”}`
 
 **API respond:**
-{
-“success”:true,
-     “payload”: {
-     "userid": 1,
-     "username": “Juice”,
-     "password": JSON Web Token here}
-}
+`{
+    “success”:true,
+       “payload”: {
+       "userid": 1,
+       "username": “Juice”,
+       "password": JSON Web Token here}
+}`
 
 ## POSTBOOK (POST)
 
@@ -57,13 +57,12 @@ none
 texttrader.com/api/post-book 
 
 **Request body:**
-
-{"title":value,
+`{"title":value,
 "author":value,
-"ISBN":"value"}
+"ISBN":"value"}`
 
 **API respond:**
-{
+`{
   “success”: true,
   “payload”: {
      "book_id":17,
@@ -71,7 +70,7 @@ texttrader.com/api/post-book
      "Author": “Billy Smith”,
      "ISBN": “978190”,
      "owner_id": 3}
-}
+}`
 
 ## DELETEBOOK (DELETE)
 
@@ -99,7 +98,7 @@ none
 texttrader.com/api/books
 
 **API respond:**
-[
+`[
    {"book_id":17,
     "Title": “Coding for Dummies”, 
     "Author": “Billy Smith”,
@@ -110,7 +109,7 @@ texttrader.com/api/books
     "Author": “Anne Davis”,
     "ISBN": “117357”,
     "owner_id": 1}
-]
+]`
 
 ## GETBOOK (GET)
 
@@ -124,10 +123,10 @@ title - the title of the book
 texttrader.com/api/books/title?title=“anthropology” 
 
 **Request body:**
-{"title": “Anthropology”}
+`{"title": “Anthropology”}`
 
 **API respond:**
-{"title": “Anthropology”, 
+`{"title": “Anthropology”, 
 "author": “Anne Davis”,
-"ISBN": “117357”}
+"ISBN": “117357”}`
 
