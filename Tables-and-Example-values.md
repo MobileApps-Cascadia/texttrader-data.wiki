@@ -40,14 +40,6 @@
 | City | VARCHAR | City of the school |
 | State | VARCHAR | State of the school |
 
-### Table Name: Messages
-| Column name | Value Type | Purpose |
-| ------------- | ------------- | ------------- |
-| Message_ID | INT | Primary Key |
-| Sender_ID(User_ID) | INT | Foreign key |
-| Recipient_ID(User_ID) | INT | Foreign key |
-| Message_Text | VARCHAR | The message text |
-
 # Sample Values: 
 ### Table Name: Users
 | User_ID | Username | Password| Email| School_ID |
@@ -83,10 +75,3 @@
 | 1 | Cascadia | Bothell | WA | 134 AVE NE |
 | 2 | UW | Seattle | WA | 14 ST South |
 | 3 | WSU | Pullman | WA | 197 CT W |
-
-### Table Name: Messages		
-| Message_ID | Message_Text | Recipient	| Sender |
-| ------------- | ------------- | ------------- |------------- |
-| 1 | “Hello, I would like to meet up for this book.” | 1 | 3 |
-| 2 | “What time works for you?” | 3 | 1 |
-| 3 | “2 PM works for me!” | 1 | 3 |
