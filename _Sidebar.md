@@ -1,5 +1,0 @@
-* [Home](https://github.com/MobileApps-Cascadia/texttrader-data/wiki)
-* [Considerations for Data Models](https://github.com/MobileApps-Cascadia/texttrader-data/wiki/Considerations-for-Data-Model)
-* [Data Models](https://github.com/MobileApps-Cascadia/texttrader-data/wiki/Data-Models)
-* [Tables and Example Values](https://github.com/MobileApps-Cascadia/texttrader-data/wiki/Tables-and-Example-values)
-* [API Design](https://github.com/MobileApps-Cascadia/texttrader-data/wiki/API-Design)
