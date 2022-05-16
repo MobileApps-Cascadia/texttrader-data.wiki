@@ -1,0 +1,1 @@
+* Stuff about how the register and login works
