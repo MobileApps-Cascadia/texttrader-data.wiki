@@ -8,12 +8,6 @@
 | Email | VARCHAR | Users chosen email for account recovery |
 | School_ID | INT | Foreign key of where the user goes to school |
 
-### Table Name: Profile_History
-| Column name | Value Type | Purpose |
-| ------------- | ------------- | ------------- |
-| User_ID | INT | Foreign Key | 
-| Listing_History(Listing_ID) | INT | Foreign Key |
-| Message_History(Message_ID) |	INT | Foreign key |
 
 ### Table Name: Books
 | Column name | Value Type | Purpose |
@@ -47,13 +41,6 @@
 | 1 | Steve | 7196759210defdc0 | steve@mail.com | 3 |
 | 2 | Jill | 6177398791fgwed9 | jill@mail.com | 2 |
 | 3 | Bill | 1497372110aewio3 | bill@mail.com | 1 |
-
-### Table Name: Profile_History
-| User_ID | Listing_History | Message_History |
-| ------------- | ------------- | ------------- |
-| 3 | 2 | 1 |
-| 1 | 3 | 2 |
-| 2 | 1 | 3 |
 
 ### Table Name: Books
 | Book_id | ISBN | Book_Title | Author_First_Name | Author_Last_Name | 
