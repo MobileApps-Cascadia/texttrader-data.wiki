@@ -8,5 +8,5 @@ While completing the API development course (465) at Cascadia College, we practi
 
 ## New Setup
 
-When first switching to DynamoDB I dropped all the tables in favor of using one table to store all the data as is recommended in all DynamoDB documentation. However, that process was difficult to code for, and after much researching and talking with my mentor I switched to a multi-table setup using 2 tables. One to store all the user information and one for all the book information.
+When first switching to DynamoDB I dropped all the tables in favor of using one table to store all the data as is recommended in all DynamoDB documentation. However, that process was difficult to code for, and after much researching and talking with my mentor I switched to a multi-table setup using 2 tables. One to store all the user information and one for all the book information. You can find the model for the new set up at the bottom of the data models section in this wiki.
 
