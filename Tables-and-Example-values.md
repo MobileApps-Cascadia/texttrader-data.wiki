@@ -16,7 +16,7 @@
 | ISBN | VARCHAR | Book identifier |
 | BookTitle | VARCHAR | Book title |
 | AuthFirstName | VARCHAR |	Books authors first name |
-| AutLastName | VARCHAR | Books authors last name |
+| AuthLastName | VARCHAR | Books authors last name |
 | Location | VARCHAR | Which school the book belongs to |
 
 ### Table Name: User_Books
