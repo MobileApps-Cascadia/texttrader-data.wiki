@@ -2,62 +2,62 @@
 ### Table Name: Users
 | Column name | Value Type| Purpose |
 | ------------- | ------------- | ------------- |
-| User_ID | INT | Primary Key |
+| UserID | INT | Primary Key |
 | Username | VARCHAR | User chosen name |
 | Password | VARCHAR | User chosen password to login |
 | Email | VARCHAR | Users chosen email for account recovery |
-| School_ID | INT | Foreign key of where the user goes to school |
+| SchoolID | INT | Foreign key of where the user goes to school |
 
 
 ### Table Name: Books
 | Column name | Value Type | Purpose |
 | ------------- | ------------- | ------------- |
-| Book_ID | INT | Primary Key |
+| BookID | INT | Primary Key |
 | ISBN | VARCHAR | Book identifier |
-| Book_Title | VARCHAR | Book title |
-| Author_First_Name | VARCHAR |	Books authors first name |
-| Autor_Last_Name | VARCHAR | Books authors last name |
+| BookTitle | VARCHAR | Book title |
+| AuthFirstName | VARCHAR |	Books authors first name |
+| AutLastName | VARCHAR | Books authors last name |
 | Location | VARCHAR | Which school the book belongs to |
 
 ### Table Name: User_Books
 | Column name | Value Type | Purpose |
 | ------------- | ------------- | ------------- |
-| Listing_ID | INT | Primary Key |
-| User_ID | INT | Foreign Key |
-| Book_ID | INT | Foreign Key |
+| ListingID | INT | Primary Key |
+| UserID | INT | Foreign Key |
+| BookID | INT | Foreign Key |
 
 ### Table Name: Schools
 | Column name | Value Type | Purpose |
 | ------------- | ------------- | ------------- |
-| School_ID | INT | Primary Key |
-| School_Name | VARCHAR | Name of the school |
+| SchoolID | INT | Primary Key |
+| SchoolName | VARCHAR | Name of the school |
 | City | VARCHAR | City of the school |
 | State | VARCHAR | State of the school |
 
 # Sample Values: 
 ### Table Name: Users
-| User_ID | Username | Password| Email| School_ID |
+| UserID | Username | Password| Email| SchoolID |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 1 | Steve | 7196759210defdc0 | steve@mail.com | 3 |
 | 2 | Jill | 6177398791fgwed9 | jill@mail.com | 2 |
 | 3 | Bill | 1497372110aewio3 | bill@mail.com | 1 |
 
 ### Table Name: Books
-| Book_id | ISBN | Book_Title | Author_First_Name | Author_Last_Name | 
+| BookID | ISBN | BookTitle | AuthFirstName | AuthLastName | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | 1 | 171717 | WW2 facts | Elliot Writer |	
 | 2 | 123364 | Biology facts | Sarah Knowledge |	
 | 3 | 983460 | Algebra 4 U | Emily Smart |	
 
 ### Table Name: User_Books
-| Listing_ID |	User_ID | Book_ID |
+| ListingID |	UserID | BookID |
 | ------------- | ------------- | ------------- |
 | 1 | 3 | 2 |
 | 2 | 1 | 3 |
 | 3 | 2 | 1 |
 
 ### Table Name: Schools
-| School_ID | School_Name | City | State | Address |
+| SchoolID | SchoolName | City | State | Address |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 1 | Cascadia | Bothell | WA | 134 AVE NE |
 | 2 | UW | Seattle | WA | 14 ST South |
