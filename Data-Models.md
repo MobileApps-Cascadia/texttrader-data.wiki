@@ -1,4 +1,4 @@
-#RDBMS Data Models
+# RDBMS Data Models
 ## Conceptual Model: 
 
 ![Conceptual diagram](https://github.com/MobileApps-Cascadia/texttrader-data/blob/develop/Wiki-images/concept%20model%20-%20refined.PNG)
