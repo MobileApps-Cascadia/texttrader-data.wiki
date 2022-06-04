@@ -1,3 +1,5 @@
+# _This was the initial set up before switching to DynamoDB which is NoSQL_
+
 # Characteristics: 
 ### Table Name: Users
 | Column name | Value Type| Purpose |
