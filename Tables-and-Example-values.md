@@ -1,4 +1,4 @@
-# _This was the initial set up before switching to DynamoDB which is NoSQL_
+# _This was the initial setup before switching to DynamoDB which is NoSQL and most of the tables were dropped.
 
 # Characteristics: 
 ### Table Name: Users
