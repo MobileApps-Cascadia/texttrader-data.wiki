@@ -4,7 +4,7 @@ When I started creating the data model for TextTrader, I had envisioned using so
 
 ## Switching to NoSQL
 
-While completing the API development course (465) at Cascadia College, we practiced development with two frameworks: API-Gateway with Lambda and Django REST Framework. Due to the time constraints and ease of use of API-Gateway, I decided to go with it for the development of the API. API-Gateway uses DynamoDB by default because of the AWS integration. We also only learned to use API-Gateway with DynamoDB as well, and DynamoDB has free options whereas to create an RDS instance for API-Gateway would be costly. With these considerations in mind, I decided to try my hand at integrating the NoSQL database into the project instead.
+While completing the API development course (BIT 465) at Cascadia College, we practiced development with two frameworks: API-Gateway with Lambda and Django REST Framework. Due to the time constraints and ease of use of API-Gateway, I decided to go with it for the development of the API. API-Gateway uses DynamoDB by default because of the AWS integration. We also only learned to use API-Gateway with DynamoDB as well, and DynamoDB has free options whereas to create an RDS instance for API-Gateway would be costly. With these considerations in mind, I decided to try my hand at integrating the NoSQL database into the project instead.
 
 ## New Setup
 
